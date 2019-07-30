@@ -18,7 +18,6 @@ _experimental feature_
 
 ## Sử dụng
 
-### Nguyên tắc gợi ý
 - Cần gõ tối thiểu 2 ký tự để gợi ý bắt đầu kích hoạt
 - Việc tìm từ phù hợp sẽ theo thứ tự sau:
    1. Ký tự đầu của mỗi từ
@@ -30,3 +29,9 @@ _experimental feature_
    3. Chuỗi từ có chứa từ
 
       Ex: `Công Nghệ Thông Tin`, loại bỏ ký tự đặt biệt `congnghethongtin` => `nghe`, `thongtin`, ...
+   4. Nếu keyword chỉ chứa ký tự hoa, thì kết quả mặc định sẽ in hoa
+
+      Ex: `Công Nghệ Thông Tin` => `CN` => `CÔNG NGHỆ THÔNG TIN`
+- Sau khi match được từ muốn sử dụng
+   - Dùng **Ctrl+`** hoặc **Ctrl+~** để điều chỉnh suggestion cho phù hợp
+   - Dùng **Ctrl+<NUM>** hoặc **Up/Down/Ctrl+Enter** để chọn từ cần sử dụng
