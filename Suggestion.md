@@ -1,13 +1,5 @@
 _experimental feature_
 
-## TODO
-
-- Cho phép thay đổi phím tắt
-- Đồng bộ trên cloud với [chrome.storage](https://developer.chrome.com/apps/storage) (dung lượng khá hạn chế)
-- Import file/http/...
-- Chuyển đổi nhiều bộ gợi ý khác nhau
-- Custom matching keyword
-
 ## Cài đặt
 
 1. Chuột phải vào biểu tượng chrome-unikey, chọn `Options`
@@ -35,3 +27,11 @@ _experimental feature_
 - Sau khi match được từ muốn sử dụng
    - Dùng **Ctrl+`** hoặc **Ctrl+~** để điều chỉnh suggestion cho phù hợp
    - Dùng **Ctrl+<NUM>** hoặc **Up/Down/Ctrl+Enter** để chọn từ cần sử dụng
+
+## TODO
+
+- Cho phép thay đổi phím tắt
+- Đồng bộ trên cloud với [chrome.storage](https://developer.chrome.com/apps/storage) (dung lượng khá hạn chế)
+- Import file/http/...
+- Chuyển đổi nhiều bộ gợi ý khác nhau
+- Custom matching keyword
