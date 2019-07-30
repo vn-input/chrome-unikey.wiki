@@ -6,6 +6,7 @@ _experimental feature_
 - Đồng bộ trên cloud với [chrome.storage](https://developer.chrome.com/apps/storage) (dung lượng khá hạn chế)
 - Import file/http/...
 - Chuyển đổi nhiều bộ gợi ý khác nhau
+- Custom matching keyword
 
 ## Cài đặt
 
