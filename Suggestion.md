@@ -2,7 +2,7 @@ _experimental feature_
 
 ## Cài đặt
 
-1. Chuột phải vào biểu tượng chrome-unikey, chọn `Options`
+1. Chuột phải vào biểu tượng **chrome-unikey** trên trình duyệt `Chrome`, chọn `Options`
 2. Chuyển qua Tab `Suggestion` -> `Enable suggestion`
 3. Stick thêm các option thấy phù hợp với nhu cầu sử dụng cá nhân
 4. Copy/paste hoặc gõ các từ muốn gợi ý vào
