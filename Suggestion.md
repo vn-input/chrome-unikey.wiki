@@ -25,8 +25,8 @@ _experimental feature_
 
       Ex: `Công Nghệ Thông Tin` => `CN` => `CÔNG NGHỆ THÔNG TIN`
 - Sau khi match được từ muốn sử dụng
-   - Dùng **Ctrl+`** hoặc **Ctrl+~** để điều chỉnh suggestion cho phù hợp
-   - Dùng **Ctrl+<NUM>** hoặc **Up/Down/Ctrl+Enter** để chọn từ cần sử dụng
+   - Dùng **Ctrl+`** hoặc **Ctrl+~** để điều chỉnh suggestion cho phù hợp (hoa/thường/xóa dấu)
+   - Dùng **Ctrl+&lt;NUM&gt;** hoặc **Up/Down/Ctrl+Enter** để chọn từ cần sử dụng
 
 ## TODO
 
